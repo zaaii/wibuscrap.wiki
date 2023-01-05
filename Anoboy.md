@@ -4,21 +4,18 @@
   https://wibuscrap.vercel.app/api/anoboy
 ```
 
-| Parameter | Type     | Description                |
-| :-------- | :------- | :------------------------- |
-| `api_key` | `string` | **Required**. Your API key |
-
-#### Get item
+#### [Get Latest Anime On Page](https://wibuscrap.vercel.app/api/anoboy?page=2)
 
 ```http
-  GET /api/items/${id}
+  https://wibuscrap.vercel.app/api/anoboy?page=2
 ```
 
-| Parameter | Type     | Description                       |
-| :-------- | :------- | :-------------------------------- |
-| `id`      | `string` | **Required**. Id of item to fetch |
-
-#### add(num1, num2)
-
-Takes two numbers and returns the sum.
+#### [Get Detail Anime And Stream Link](http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~)
+```http
+  http://wibuscrap.vercel.app/api/anoboy/:param
+```
+**contoh:**
+```http
+  http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~
+```
 
