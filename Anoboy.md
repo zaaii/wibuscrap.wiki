@@ -13,9 +13,8 @@
 #### [Get Detail Anime And Stream Link](http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~)
 ```http
   http://wibuscrap.vercel.app/api/anoboy/:param
-```
-**contoh:**
-```http
-  http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~
+
+**contoh**
+http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~
 ```
 
