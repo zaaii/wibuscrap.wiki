@@ -1,7 +1,7 @@
 #### Get Latest Anime
 
 ```http
-  [GET /api/anoboy](https://wibuscrap.vercel.app/api/anoboy)
+  https://wibuscrap.vercel.app/api/anoboy
 ```
 
 | Parameter | Type     | Description                |
