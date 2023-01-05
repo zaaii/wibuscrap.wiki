@@ -14,7 +14,7 @@
 ```http
   http://wibuscrap.vercel.app/api/anoboy/:param
 
-**contoh**
-http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~
+  Contoh:
+  http://wibuscrap.vercel.app/api/anoboy/2023~01~megaton-kyuu-musashi-season-2-episode-6~
 ```
 
