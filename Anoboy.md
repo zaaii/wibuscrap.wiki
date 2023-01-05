@@ -1,4 +1,4 @@
-#### Get Latest Anime
+#### [Get Latest Anime](https://wibuscrap.vercel.app/api/anoboy)
 
 ```http
   https://wibuscrap.vercel.app/api/anoboy
